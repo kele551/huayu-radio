@@ -4,8 +4,8 @@
 1 ICON "icon.ico"
 
 1 VERSIONINFO
-FILEVERSION 0,4,6,0
-PRODUCTVERSION 0,4,6,0
+FILEVERSION 0,4,7,0
+PRODUCTVERSION 0,4,7,0
 FILEOS 0x40004
 FILETYPE 0x1
 BEGIN
@@ -15,13 +15,13 @@ BEGIN
     BEGIN
       VALUE "CompanyName", "HaiFeng (kele551)"
       VALUE "FileDescription", "华语电台在线聆听"
-      VALUE "FileVersion", "0.4.6"
+      VALUE "FileVersion", "0.4.7"
       VALUE "InternalName", "huayu-radio"
       VALUE "LegalCopyright", "Copyright (C) 2026 HaiFeng (kele551)"
       VALUE "Comments", "https://github.com/kele551/huayu-radio"
       VALUE "OriginalFilename", "huayu-radio.exe"
       VALUE "ProductName", "华语电台在线聆听"
-      VALUE "ProductVersion", "0.4.6"
+      VALUE "ProductVersion", "0.4.7"
     END
   END
   BLOCK "VarFileInfo"
