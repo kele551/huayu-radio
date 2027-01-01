@@ -1,0 +1,35 @@
+# ── 对外只发成品：源码与构建链一律不进仓库 ──
+/src/
+/tools/
+/ui/
+/vendor/
+/Cargo.toml
+/Cargo.lock
+/build.rs
+/build.ps1
+/功能清单.json
+
+# 本机交付、日志、素材
+/交付/
+/logs/
+/assets/
+*.log
+
+# 编译缓存
+/target/
+
+# dist 只留成品与升级清单
+/dist/*
+!/dist/huayu-radio.exe
+!/dist/update.json
+!/dist/stations.json
+
+# 运行期产物与临时文件
+/dist/上报状态-*.json
+/dist/运行标记-*.json
+*.tmp
+dist/twradio.old-*.exe
+dist/twradio.update.tmp
+
+# 成品安装包只走 release 附件，不进仓库
+/dist/*.exe

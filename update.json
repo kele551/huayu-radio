@@ -1,0 +1,7 @@
+{
+  "url": "https://github.com/kele551/huayu-radio/releases/latest/download/huayu-radio.exe",
+  "version": "0.4.5",
+  "size": 10726912,
+  "sha256": "802fdfe52fa252e432f659d9ae08b6ffb36ede46554123b80ae5df75df569453",
+  "notes": "切台提速：同时打两个候选地址取先通的、令牌缓存按服务器实际寿命（5 秒）走、跳转后的节点地址复用。实测中廣流行網首次 2.68 秒、切回 1.68 秒（此前 5.7~6.2 秒）。同时修掉三处选路缺陷：明文 http 的电台不再被强行加密握手、选路失败不再重复尝试把等待时间翻倍、断流自动重连也走同一条快路径。"
+}
